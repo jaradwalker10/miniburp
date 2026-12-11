@@ -1,0 +1,21 @@
+<idea-plugin>
+    <id>org.miniburp.httprequestmaker</id>
+    <name>MiniBurp</name>
+    <version>1.0.6</version>
+    <vendor>org.miniburp</vendor>
+
+    <description>
+        Build and send HTTP requests directly from a tool window.
+        Form builder, raw editor, User-Agent presets, security headers,
+        cookie helpers and more.
+    </description>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <toolWindow
+                id="MiniBurp HTTP"
+                anchor="right"
+                factoryClass="org.miniburp.RequestToolWindowFactory"/>
+    </extensions>
+</idea-plugin>
